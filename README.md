@@ -146,13 +146,12 @@ Power Analysis
 
 
 
-Parameter| Normal ALU| Shared ALU| Clock/Reset ALU| Operand Isolation
 
-Total Power| 108 mW| 110 mW| 111 mW| 111 mW
+Parameter	Normal ALU	 Shared ALU	 Clock/Reset ALU	 Operand Isolation
+Total Power	108 mW	 110 mW	 111 mW	 111 mW
+Dynamic Power	 4 mW	 6 mW	 6 mW	6 mW
+Static Power	104 mW	104 mW	104 mW	 104 mW
 
-Dynamic Power| 4 mW| 6 mW| 6 mW| 6 mW
-
-Static Power| 104 mW| 104 mW| 104 mW| 104 mW
 
 
 
@@ -160,13 +159,10 @@ Timing Analysis
 
 
 
-Parameter| Normal ALU| Shared ALU| Clock/Reset ALU| Operand Isolation
-
-WNS| +0.027 ns| +0.117 ns| +0.095 ns| +0.123 ns
-
-WHS| +0.102 ns| +0.022 ns| +0.114 ns| +0.146 ns
-
-WPWS| +4.500 ns| +4.500 ns| +4.500 ns| +4.500 ns
+Parameter	Normal ALU	 Shared ALU	Clock/Reset ALU	 Operand Isolation
+ WNS	 +0.027 ns 	 +0.117 ns 	+0.095 ns 	+0.123 ns
+WHS	 +0.102 ns	 +0.022 ns	 +0.114 ns	 +0.146 ns
+WPWS	 +4.500 ns	 +4.500 ns	 +4.500 ns	 +4.500 ns
 
 
 
